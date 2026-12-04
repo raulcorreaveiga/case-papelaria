@@ -54,7 +54,3 @@ As duas categorias empataram em volume. Papel gerou dois terços da receita porq
 
 Em uma cópia do CSV, altere a quantidade do item 1 de 2 para 3 e execute novamente. Papel passa a 7 unidades e R$ 75,00. O resultado de Escrita permanece em 6 unidades e R$ 30,00.
 
-## Referência de apresentação
-
-A organização do estudo em problema, arquitetura, modelagem e reprodução segue o [case de lakehouse de Patrick Verol](https://github.com/patrickverol/datalakehouse-snowflake-databricks).
-
