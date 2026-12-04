@@ -1,0 +1,7 @@
+item,pedido,produto,categoria,quantidade,preco_centavos
+1,A,Caderno,Papel,2,1500
+2,A,Caneta,Escrita,1,500
+3,B,Bloco,Papel,3,500
+4,C,Caneta,Escrita,4,500
+5,D,Caderno,Papel,1,1500
+6,D,Caneta,Escrita,1,500
