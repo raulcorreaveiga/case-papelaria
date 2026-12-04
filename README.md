@@ -1,4 +1,4 @@
-# Case 01 · Da venda à receita por categoria
+# Case · Pipeline de Dados prontos para Visualização
 
 ![Arquitetura do pipeline de BI, da origem SQL aos indicadores](arquitetura.png)
 
